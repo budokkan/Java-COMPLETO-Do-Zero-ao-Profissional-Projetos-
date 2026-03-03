@@ -1,0 +1,5 @@
+INDEX VERSION 1.134+/home/joao-pedro/codigo /exercicio/.metadata/.plugins/org.eclipse.jdt.core
+311411281.index
+4238621379.index
+2769879155.index
+1865797976.index
